@@ -1,0 +1,34 @@
+.card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 280px;
+}
+
+.card:hover {
+  border-color: #646cff;
+  transform: translateY(-15px);
+}
+
+.profile-img {
+  border: 5px solid #646cff;
+  border-radius: 50%;
+  height: 150px;
+  margin-bottom: 20px;
+  object-fit: cover;
+  width: 150px;
+}
+
+h3 {
+  color: white;
+  margin: 10px 0;
+}
+
+p {
+  color: #888;
+  font-size: 0.9rem;
+}
